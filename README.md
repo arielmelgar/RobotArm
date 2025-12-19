@@ -59,7 +59,9 @@ git clone https://github.com/arielmelgar/RobotArm/edit/main/README.md
 
 Descargar e instalar **Arduino IDE** desde el sitio oficial de Arduino.
 
-
+   ```
+   https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json](https://arduino-ide.softonic.com/?psafe_param=1&utm_source=SEM&utm_medium=paid&utm_campaign=ES_LATAM_DSA_HKD_HUF&gad_source=1&gad_campaignid=20922656616&gbraid=0AAAAAC5PVT5H6t7qf6d1hG9KUf9Ke39b9&gclid=EAIaIQobChMIu4yByOLJkQMVrSZECB1AMgneEAAYASAAEgKglfD_BwE#google_vignette
+   ```
 
 ### 3️. Instalar el core del ESP32
 
